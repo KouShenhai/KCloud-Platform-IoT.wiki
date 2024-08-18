@@ -1,1 +1,1 @@
-Welcome to the KCloud-Platform-Alibaba wiki!
+Welcome to the KCloud-Platform-IoT wiki!
